@@ -1,7 +1,7 @@
 ### Introduction
-[Home](https://github.com/mustafacagataytulun/bounswe573-2022/wiki)
+* [Home](https://github.com/mustafacagataytulun/bounswe573-2022/wiki)
 
 ***
 
 ### Research
-[Git](https://github.com/mustafacagataytulun/bounswe573-2022/wiki/Git)
+* [Git](https://github.com/mustafacagataytulun/bounswe573-2022/wiki/Git)
