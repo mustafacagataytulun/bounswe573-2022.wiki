@@ -1,4 +1,3 @@
-## Git
 Git is a distributed revision control system. It enables multiple developers to work in their local versions offline and merge them together later in a remote repository online. It is different from TFVC and other central revision control systems in this regard.
 
 Below are some basic concepts in Git.
