@@ -37,6 +37,9 @@ admin.site.register(Type)
 ```
 
 ### Views
-Using templates for views is a much better idea. Templates reside in _templates_ folder.
+* Using templates for views is a much better idea. Templates reside in _templates_ folder.
 
-It is a nice idea to use `url` template helper to generate hyperlinks. Don't forget to add an `app_name` to _urls.py_ file and use it in templates. This is called "Namespacing URL Names".
+* It is a nice idea to use `url` template helper to generate hyperlinks. Don't forget to add an `app_name` to _urls.py_ file and use it in templates. This is called "Namespacing URL Names".
+
+* It is a good idea to use class-based generic views from the beginning of a project. Generic views allows us to remove redundant code in views especially for list and detail views.
+
