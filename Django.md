@@ -8,7 +8,7 @@ Django is a web application framework for Python.
 `python3 -m pip install psycopg2-binary`
 * PostgreSQL connection properties should be set according to this: [Django PostgreSQL Notes](https://docs.djangoproject.com/en/4.0/ref/databases/#postgresql-notes)
     * Create _.pg_service.conf_ file in _~_ directory.
-    * Create _.pgpass_ file in project root directory.
+    * Create _.pgpass_ file in project root directory. **Caveat:** Add lines also for postgres and test_{applicationDbName} for automated testing to work.
     * Migrate database with this command: `python3 manage.py migrate`
 * DB models are defined in _models.py_ file.
 * We need to add applications inside the _settings.py_ file by its AppConfig namespace and name.
