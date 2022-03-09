@@ -3,7 +3,7 @@ Django is a web application framework for Python.
 ### Keypoints
 * Endpoints in the application are managed in _urls.py_ files.
 * We can define our views in _views.py_ files.
-* General settings for the whole application (including database connection) are in _settings.py_ file.
+* General settings for the whole application (including database connection) are in _settings.py_ file. **TIME_ZONE** setting seems to be critical for a fairly amount of places in Django including view testing, so don't forget to set that correctly.
 * PostgreSQL connection from Python apps require a driver named _psycopg2, which can be installed like this: 
 `python3 -m pip install psycopg2-binary`
 * PostgreSQL connection properties should be set according to this: [Django PostgreSQL Notes](https://docs.djangoproject.com/en/4.0/ref/databases/#postgresql-notes)
@@ -42,4 +42,7 @@ admin.site.register(Type)
 * It is a nice idea to use `url` template helper to generate hyperlinks. Don't forget to add an `app_name` to _urls.py_ file and use it in templates. This is called "Namespacing URL Names".
 
 * It is a good idea to use class-based generic views from the beginning of a project. Generic views allows us to remove redundant code in views especially for list and detail views.
+
+### Testing
+* Tests for an application can be run by: `python3 manage.py test {applicationName}`
 
