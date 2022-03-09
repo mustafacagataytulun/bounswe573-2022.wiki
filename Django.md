@@ -15,7 +15,6 @@ Django is a web application framework for Python.
 * After creating some models, migration file can be created by `python3 manage.py makemigrations polls` command.
 * Migration script can be seen with this: `python3 manage.py sqlmigrate polls 0001`
 * It may be useful sometime to check for issues with `python3 manage.py check`.
-* 
 
 ### DB Model Development Flow
 1. Modify _models.py_ file.
@@ -36,3 +35,8 @@ Models desired to be edited in admin site must be registered in the _admin.py_ f
 ```python
 admin.site.register(Type)
 ```
+
+### Views
+Using templates for views is a much better idea. Templates reside in _templates_ folder.
+
+It is a nice idea to use `url` template helper to generate hyperlinks. Don't forget to add an `app_name` to _urls.py_ file and use it in templates. This is called "Namespacing URL Names".
