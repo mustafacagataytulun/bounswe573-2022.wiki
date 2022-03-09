@@ -10,4 +10,29 @@ Django is a web application framework for Python.
     * Create _.pg_service.conf_ file in _~_ directory.
     * Create _.pgpass_ file in project root directory.
     * Migrate database with this command: `python3 manage.py migrate`
+* DB models are defined in _models.py_ file.
+* We need to add applications inside the _settings.py_ file by its AppConfig namespace and name.
+* After creating some models, migration file can be created by `python3 manage.py makemigrations polls` command.
+* Migration script can be seen with this: `python3 manage.py sqlmigrate polls 0001`
+* It may be useful sometime to check for issues with `python3 manage.py check`.
 * 
+
+### DB Model Development Flow
+1. Modify _models.py_ file.
+2. Create migrations: `python3 manage.py makemigrations {applicationName} -n {migrationName}`
+3. Run migrations: `python3 manage.py migrate`
+
+### Admin Site
+Django provides an admin site application to modify database entities. It requires a super user. It can be created with the command below.
+
+```bash
+python3 manage.py createsuperuser
+```
+
+Afterwards, it can be accessed by `/admin/` path while the server is running.
+
+Models desired to be edited in admin site must be registered in the _admin.py_ file in the corresponding application like this:
+
+```python
+admin.site.register(Type)
+```
