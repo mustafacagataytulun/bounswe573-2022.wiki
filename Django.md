@@ -46,3 +46,10 @@ admin.site.register(Type)
 ### Testing
 * Tests for an application can be run by: `python3 manage.py test {applicationName}`
 
+* _tests.py_ file can be huge even for a medium-sized project. Hence, it is a good idea to split tests into multiple files by creating a _tests_ directory and put tests into files such as _test_models.py_ and _test_views.py_. After that, tests can be run by: `python3 manage.py test {applicationName}/tests` (the last part is practically the relative path to the current working directory.)
+
+### Static Files
+* Static files goes into _static_ directory.
+
+* Namespacing static files would be a good idea (to avoid name collisions when referencing).
+
