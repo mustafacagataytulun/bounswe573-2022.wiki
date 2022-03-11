@@ -10,6 +10,7 @@ Django is a web application framework for Python.
     * Create _.pg_service.conf_ file in _~_ directory.
     * Create _.pgpass_ file in project root directory. **Caveat:** Add lines also for postgres and test_{applicationDbName} for automated testing to work.
     * Migrate database with this command: `python3 manage.py migrate`
+* A Django project consists of applications, and we can create a new application by: `python manage.py startapp {applicationName}`
 * DB models are defined in _models.py_ file.
 * We need to add applications inside the _settings.py_ file by its AppConfig namespace and name.
 * After creating some models, migration file can be created by `python3 manage.py makemigrations polls` command.
