@@ -1,0 +1,32 @@
+These are the user stories for the co-learning application:
+
+- As a guest, I want to register to the system without email verification, so that I can use all features of the application instead of just browsing.
+- As a first-time registered user, I want to select my user interest, so that the application show recommended learning spaces to me to join.
+- As a user, I want to fill my profile, so that other users can see who am I.
+- As a user, I want to change my interests in my profile, so that the system can recommend me learning spaces according to my new interests.
+- As a user, I want to create learning spaces, so that other like-minded users can join my learning space and we learn together.
+- As a user, I want to join learning spaces, so that I start to contribute to co-learning effort in that space.
+- As a user, I want to ask questions, so that I can get answers for it.
+- As a user, I want to answer questions, so that I can help someone to learn that specific topic.
+- As a user, I want to give feedback, so that the related item will become better.
+- As a user, I want to receive badges, so that my time and contributions are rewarded in the platform.
+- As a user, I want to upvote content, so that the content quality and helpfulness can be seen better.
+- As a user, I want to downvote content, so that the bad quality content can be seen immediately.
+- As a user, I want to edit content freely, so that I can feel the co-learning effort instead of just solitary learning.
+- As a user, I want to report users with bad behaviour, so that the platform can be free of malevolent users.
+- As a user, I want to add multimedia to the platform, so that users who is not good with reading can benefit from different learning techniques.
+- As a user, I want to specify recommended prerequisites for content, so that other users can understand the level of that content better.
+- As a guest, I want to search learning spaces, so that I can find out if there is an existing learning space for my topic.
+- As a guest, I want to view inside the learning spaces, so that I can figure out if I can benefit from that space.
+- As a user, I want to add tags to learning spaces, so that other users can find the learning space easier.
+- As a user, I want to add tags to content, so that other users can find content easier.
+- As a user, I want to create quizzes, so that other users can measure their knowledge.
+- As a user, I want to solve quizzes, so that I can measure my knowledge.
+- As a user, I want to ignore other users that I selected, so that I can be not bothered by them.
+- As a learning space owner, I want to mute users that I selected, so that they cannot disturb other users.
+- As a user, I want to add items to the glossary of the learning space, so that new users can learn meaning of certain terms about that topic.
+- As a user, I want to see learning spaces I joined in home page, so that I can quickly dive into them where I left.
+- As a user, I want to add other users to my friend list, so that I can follow them better.
+- As a user, I want to send direct messages to other users, so that I can communicate them.
+- As a user, I want to see a list of co-learners in the learning space, so that I can see who is with me.
+- As a user, I want to see a list of online co-learners in the learning space, so that I can see what they are doing right now.
