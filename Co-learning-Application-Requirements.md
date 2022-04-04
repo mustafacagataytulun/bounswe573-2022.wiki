@@ -1,8 +1,8 @@
 These are the user stories for the co-learning application:
 
 - As a guest, I want to register to the system without email verification, so that I can use all features of the application instead of just browsing.
-- As a first-time registered user, I want to select my user interest, so that the application show recommended learning spaces to me to join.
-- As a user, I want to fill my profile, so that other users can see who am I.
+- As a first-time registered user, I want to select my user interest, so that the application shows recommended learning spaces to me to join.
+- As a user, I want to fill my profile, so that other users can see who I am.
 - As a user, I want to change my interests in my profile, so that the system can recommend me learning spaces according to my new interests.
 - As a user, I want to create learning spaces, so that other like-minded users can join my learning space and we learn together.
 - As a user, I want to join learning spaces, so that I start to contribute to co-learning effort in that space.
@@ -13,7 +13,7 @@ These are the user stories for the co-learning application:
 - As a user, I want to upvote content, so that the content quality and helpfulness can be seen better.
 - As a user, I want to downvote content, so that the bad quality content can be seen immediately.
 - As a user, I want to edit content freely, so that I can feel the co-learning effort instead of just solitary learning.
-- As a user, I want to report users with bad behaviour, so that the platform can be free of malevolent users.
+- As a user, I want to report users with bad behavior, so that the platform can be free of malevolent users.
 - As a user, I want to add multimedia to the platform, so that users who is not good with reading can benefit from different learning techniques.
 - As a user, I want to specify recommended prerequisites for content, so that other users can understand the level of that content better.
 - As a guest, I want to search learning spaces, so that I can find out if there is an existing learning space for my topic.
