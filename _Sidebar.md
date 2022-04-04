@@ -6,5 +6,6 @@
 * [Wikidata](https://github.com/mustafacagataytulun/bounswe573-2022/wiki/Wikidata)
 * [Django](https://github.com/mustafacagataytulun/bounswe573-2022/wiki/Django)
 
-### Co-learning App
+### Colearning App
 * [Requirements](https://github.com/mustafacagataytulun/bounswe573-2022/wiki/Co-learning-Application-Requirements)
+* [Screen Mockups](https://github.com/mustafacagataytulun/bounswe573-2022/wiki/Colearning-Application-Mockups)
