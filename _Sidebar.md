@@ -10,3 +10,4 @@
 * [Requirements](https://github.com/mustafacagataytulun/bounswe573-2022/wiki/Co-learning-Application-Requirements)
 * [Screen Mockups](https://github.com/mustafacagataytulun/bounswe573-2022/wiki/Colearning-Application-Mockups)
 * [Use Case Diagram](https://github.com/mustafacagataytulun/bounswe573-2022/wiki/Colearning-Application-Use-Case-Diagram)
+* [Final Deliverables](https://github.com/mustafacagataytulun/bounswe573-2022/wiki/Final-Deliverables)
